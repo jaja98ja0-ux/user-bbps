@@ -1,0 +1,311 @@
+@import "tailwindcss";
+
+/* 
+Is ek line ka matlab hai:
+"Tailwind CSS ki saari powers is project mein le aao."
+Ab humein alag se koi config file banane ki zaroorat nahi hai (v4 ka naya feature).
+*/
+
+:root {
+  font-family: 'Inter', 'Outfit', 'Montserrat', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 700;
+  color-scheme: light dark;
+  background-color: #ffffff;
+  
+  /* Theme Variables Base */
+  --primary-color: #2563eb;
+  --primary-color-light: rgba(37, 99, 235, 0.15);
+  --primary-color-5: rgba(37, 99, 235, 0.05);
+  --primary-color-10: rgba(37, 99, 235, 0.1);
+  --primary-color-20: rgba(37, 99, 235, 0.2);
+}
+
+@theme {
+  --color-blue-50: var(--primary-color-5);
+  --color-blue-100: var(--primary-color-10);
+  --color-blue-200: var(--primary-color-20);
+  --color-blue-300: var(--primary-color); /* Approximation */
+  --color-blue-400: var(--primary-color);
+  --color-blue-500: var(--primary-color);
+  --color-blue-600: var(--primary-color);
+  --color-blue-700: var(--primary-color);
+  --color-blue-800: var(--primary-color);
+  --color-blue-900: var(--primary-color);
+
+  --color-indigo-50: var(--primary-color-5);
+  --color-indigo-100: var(--primary-color-10);
+  --color-indigo-500: var(--primary-color);
+  --color-indigo-600: var(--primary-color);
+  --color-indigo-700: var(--primary-color);
+
+  --color-emerald-50: var(--primary-color-5);
+  --color-emerald-100: var(--primary-color-10);
+  --color-emerald-500: var(--primary-color);
+  --color-emerald-600: var(--primary-color);
+  --color-emerald-700: var(--primary-color);
+}
+
+/* ── GLOBAL MOBILE FIXES ── */
+:root {
+  --brand-color: #0be9f1;
+  --brand-color-rgb: 11, 233, 241;
+}
+
+@layer base {
+  html {
+    overflow-x: clip;
+    max-width: 100%;
+    /* 'hidden' breaks position:sticky — use 'clip' instead */
+    -webkit-text-size-adjust: 100%;
+    /* Prevent font scaling on orientation change in iOS */
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    max-width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    font-weight: 700;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  /* Prevent horizontal overflow globally */
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  /* Ensure images and videos stay responsive without overriding Tailwind h-* utilities */
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* ── SCROLLBAR UTILITIES ── */
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* ── MOBILE TOUCH IMPROVEMENTS ── */
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* ── RESPONSIVE TABLE WRAPPER ── */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Prevent flex/grid items from causing overflow */
+.min-w-0 {
+  min-width: 0;
+}
+
+/* ── LANDING PAGE: Hide card deck on mobile ── */
+@media (max-width: 768px) {
+  .rp-services-right {
+    display: none !important;
+  }
+
+  .rp-services-sticky {
+    flex-direction: column !important;
+    gap: 20px !important;
+    padding: 60px 5% 0 !important;
+  }
+  
+  /* Robust horizontal scroll prevention */
+  .rp-root, .dash-root {
+    overflow-x: clip;
+    width: 100%;
+    position: relative;
+  }
+}
+
+/* ── SAFE AREA & MOBILE POLISH ── */
+@supports (padding: env(safe-area-inset-bottom)) {
+  .safe-bottom {
+    padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 5rem);
+  }
+}
+
+/* Prevent iOS Safari zoom on focused inputs on mobile without distorting tiny OTP cells */
+@media (max-width: 767px) {
+  @layer base {
+    input:not([type="checkbox"]):not([type="radio"]):not([type="color"]):not([type="range"]):not([type="file"]):not([maxlength="1"]),
+    select,
+    textarea {
+      font-size: max(16px, 1em);
+    }
+  }
+}
+
+.rp-scroll-locked {
+  overflow: hidden !important;
+  touch-action: none;
+}
+
+.rp-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.rp-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem;
+  overflow-y: auto;
+}
+
+.rp-modal-panel {
+  width: 100%;
+  max-height: 92dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* Global utility for hiding things on extremely small screens */
+@media (max-width: 380px) {
+  .hide-xs {
+    display: none !important;
+  }
+}
+
+/* ── WALLET MANAGER SCOPED GLOBAL BLACK TEXT OVERRIDES ── */
+.wallet-manager-page label,
+.wallet-manager-page input,
+.wallet-manager-page select,
+.wallet-manager-page textarea,
+.wallet-manager-page option {
+  color: #000000 !important;
+}
+
+/* User selection cards and meta elements */
+.wallet-manager-page .user-selector-selected-text,
+.wallet-manager-page .user-selector-selected-username,
+.wallet-manager-page .user-selector-placeholder,
+.wallet-manager-page .user-selector-option-name,
+.wallet-manager-page .user-selector-option-meta {
+  color: #000000 !important;
+}
+
+/* User Selection Cards Info & Lock / Release Detail Cards */
+.wallet-manager-page .selected-user-card p,
+.wallet-manager-page .selected-user-card span,
+.wallet-manager-page .lock-user-card p,
+.wallet-manager-page .lock-user-card span {
+  color: #000000 !important;
+}
+
+/* Non-semantic helper text, form captions, and form titles */
+.wallet-manager-page form label,
+.wallet-manager-page form p,
+.wallet-manager-page form span:not(.text-white):not(.animate-spin) {
+  color: #000000 !important;
+}
+
+/* Overview and general search controls */
+.wallet-manager-page .overview-search-input,
+.wallet-manager-page .user-selector-search-input {
+  color: #000000 !important;
+}
+
+/* Scoped Placeholder styling */
+.wallet-manager-page input::placeholder,
+.wallet-manager-page textarea::placeholder {
+  color: #000000 !important;
+  opacity: 1 !important;
+}
+
+/* Filters Panel and Dropdowns */
+.wallet-manager-page .filters-panel label,
+.wallet-manager-page .filters-panel select,
+.wallet-manager-page .filters-panel input,
+.wallet-manager-page .filters-panel option {
+  color: #000000 !important;
+}
+
+/* Inactive Filter buttons */
+.wallet-manager-page .filter-button:not(.bg-indigo-600) {
+  color: #000000 !important;
+}
+
+/* Breakdown Summary cards (except rose/emerald/tds/gst semantic highlights) */
+.wallet-manager-page .breakdown-summary-card h3,
+.wallet-manager-page .breakdown-summary-card div:not(.text-rose-500):not(.text-emerald-600) span,
+.wallet-manager-page .commission-impact-card p {
+  color: #000000 !important;
+}
+
+/* ── WALLET HISTORY TABLE: readable dark text on all body cells ── */
+.wallet-manager-page table thead th {
+  color: #334155 !important;
+}
+
+.wallet-manager-page table tbody td {
+  color: #1e293b !important;
+}
+
+/* Preserve semantic badge colours inside table cells */
+.wallet-manager-page table tbody td span[class*="text-emerald"] {
+  color: inherit !important;
+}
+.wallet-manager-page table tbody td span[class*="text-rose"] {
+  color: inherit !important;
+}
+.wallet-manager-page table tbody td span[class*="text-amber"] {
+  color: inherit !important;
+}
+.wallet-manager-page table tbody td span[class*="text-violet"] {
+  color: inherit !important;
+}
+.wallet-manager-page table tbody td span[class*="text-cyan"] {
+  color: inherit !important;
+}
+.wallet-manager-page table tbody td span[class*="text-blue"] {
+  color: inherit !important;
+}
+.wallet-manager-page table tbody td span[class*="text-indigo"] {
+  color: inherit !important;
+}
+
+/* Pagination buttons dark text */
+.wallet-manager-page table ~ div button:not([disabled]) {
+  color: #1e293b !important;
+}
+
+/* History error banner text */
+.wallet-manager-page .bg-rose-50 p {
+  color: inherit !important;
+}
+
+/* ── NUMBER INPUT SPINNERS & SCROLL PREVENTION ── */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}

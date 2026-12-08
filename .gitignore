@@ -1,0 +1,52 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+
+
+# Security: never commit Spring Boot build artifacts or secrets into the web bundle
+public/BOOT-INF/
+public/javap.txt
+public/**/application.properties
+public/**/application.yml
+**/application-*.properties
+
+# Env
+.env
+.env.*
+!.env.example
+backend-java/.env
+backend-java/.env.*
+!backend-java/.env.example
+
+# Maven build
+backend-java/target/
+
+# Legacy node backend (kept out of deployment)
+/backend/
+
+# Project context file — local only, never push
+context.md
+
+
+
+# Documentation and local reference files — never commit
+GO_LIVE_CHECKLIST.md
+PAYOUT_DEPLOYMENT_CHECKLIST.md
+levinaeps.txt
+netlify.toml
+*.docx
+*.csv
+
+# Razorpay Java SDK reference — local only, never push
+razorpay-java-1.4.10/

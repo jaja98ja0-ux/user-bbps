@@ -1,0 +1,47 @@
+# Render Blueprint for Rupiksha BBPS Backend + Managed PostgreSQL
+# Connect GitHub repo https://github.com/jaja98ja0-ux/user-bbps in Render -> New -> Blueprint.
+
+databases:
+  - name: rupiksha-bbps-db
+    databaseName: rupiksha
+    user: rupiksha
+    plan: free
+
+services:
+  - type: web
+    name: rupiksha-bbps-backend
+    runtime: docker
+    rootDir: backend-java
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/v1/health
+    autoDeployTrigger: commit
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: prod
+      - key: DATABASE_URL
+        fromDatabase:
+          name: rupiksha-bbps-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ALLOWED_ORIGINS
+        value: https://*.vercel.app,https://rupiksha.in,https://www.rupiksha.in
+      - key: BBPS_PROVIDER
+        value: billavenue
+      - key: ALLOW_MOCK_PROVIDERS_IN_PRODUCTION
+        value: "false"
+      - key: BILLAVENUE_LOCAL_MOCK
+        value: "true"
+      - key: BILLAVENUE_BASE_URL
+        value: https://stgapi.billavenue.com/billpay
+      - key: BILLAVENUE_ACCESS_CODE
+        sync: false
+      - key: BILLAVENUE_WORKING_KEY
+        sync: false
+      - key: BILLAVENUE_INSTITUTE_ID
+        sync: false
+      - key: BILLAVENUE_AGENT_ID
+        sync: false
+      - key: BILLAVENUE_AES_IV
+        sync: false

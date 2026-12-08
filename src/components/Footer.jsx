@@ -85,15 +85,6 @@ export default function Footer() {
                                     +91 7004128310
                                 </a>
                             </div>
-                            <div className="flex items-center gap-2">
-                                <span className="text-sm shrink-0">✉️</span>
-                                <a 
-                                    href="mailto:support@rupiksha.com" 
-                                    className="text-slate-400 hover:text-white transition-colors font-medium"
-                                >
-                                    support@rupiksha.com
-                                </a>
-                            </div>
                         </div>
                     </div>
 

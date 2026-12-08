@@ -63,7 +63,7 @@ export default function RefundPolicy() {
               Refund Policy
             </button>
             <span className="ml-auto text-xs text-slate-600 font-medium hidden md:inline-block">
-              Website: <a href="https://rupiksha.in" target="_blank" rel="noopener noreferrer" className="text-blue-600 font-semibold hover:underline">https://rupiksha.in</a>
+              Website: <a href="https://www.rupikshapay.com" target="_blank" rel="noopener noreferrer" className="text-blue-600 font-semibold hover:underline">https://www.rupikshapay.com</a>
             </span>
           </div>
         </div>
@@ -237,7 +237,7 @@ export default function RefundPolicy() {
               Contact and Support
             </h2>
             <p className="text-[15px] sm:text-base leading-relaxed text-slate-800 text-justify font-normal">
-              For refund requests, failed transactions, duplicate payments, or account activation issues, please contact Rupiksha through the official Help & Support section on <a href="https://rupiksha.in" target="_blank" rel="noopener noreferrer" className="text-blue-600 font-semibold underline underline-offset-2">https://rupiksha.in</a>.
+              For refund requests, failed transactions, duplicate payments, or account activation issues, please contact Rupiksha through the official Help & Support section on <a href="https://www.rupikshapay.com" target="_blank" rel="noopener noreferrer" className="text-blue-600 font-semibold underline underline-offset-2">https://www.rupikshapay.com</a>.
             </p>
             <p className="text-[15px] sm:text-base leading-relaxed text-slate-800 text-justify font-medium">
               Please include the transaction reference and registered account details needed to investigate your request.

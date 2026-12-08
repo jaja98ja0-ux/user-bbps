@@ -56,9 +56,9 @@ management:
         include: health,info
       cors:
         allowed-origin-patterns:
-          - "https://*.rupiksha.in"
-          - "https://rupiksha.in"
-          - "https://www.rupiksha.in"
+          - "https://*.rupikshapay.com"
+          - "https://rupikshapay.com"
+          - "https://www.rupikshapay.com"
           - "https://*.vercel.app"
           - "https://*.onrender.com"
           - "http://localhost:5173"
@@ -90,7 +90,7 @@ app:
     access-token-minutes: ${JWT_ACCESS_MINUTES:480}
     refresh-token-days: ${JWT_REFRESH_DAYS:15}
   cors:
-    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,https://rupiksha.in,https://www.rupiksha.in,https://*.vercel.app}
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,https://rupikshapay.com,https://www.rupikshapay.com,https://*.vercel.app}
   bbps:
     provider: ${BBPS_PROVIDER:billavenue}
     base-url: ${BBPS_BASE_URL:https://stgapi.billavenue.com/billpay}
@@ -143,7 +143,7 @@ spring:
 
 app:
   cors:
-    allowed-origins: ${CORS_ALLOWED_ORIGINS:https://*.vercel.app,https://rupiksha.in,https://www.rupiksha.in}
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:https://*.vercel.app,https://rupikshapay.com,https://www.rupikshapay.com}
 
 management:
   endpoints:

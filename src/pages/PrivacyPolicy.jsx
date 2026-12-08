@@ -214,7 +214,6 @@ export default function PrivacyPolicy() {
                 <p><a href="mailto:saurav.anand@rupiksha.com" className="text-blue-600 font-medium hover:underline">saurav.anand@rupiksha.com</a></p>
                 <p className="font-semibold text-slate-900">Rupiksha Services Private Limited</p>
                 <p>Prakash Path, Ahiyapur, Muzaffarpur, Bihar, 842001</p>
-                <p><span className="font-semibold text-slate-900">Email:</span> <a href="mailto:info@rupiksha.com" className="text-blue-600 font-medium hover:underline">info@rupiksha.com</a></p>
                 <p><span className="font-semibold text-slate-900">Phone:</span> <a href="tel:7004128310" className="text-blue-600 font-medium hover:underline">7004128310</a></p>
               </div>
             </div>

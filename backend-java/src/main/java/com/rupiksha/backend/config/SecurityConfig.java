@@ -76,9 +76,9 @@ public class SecurityConfig {
         boolean prod = List.of(env.getActiveProfiles()).contains("prod");
 
         Set<String> originPatterns = new LinkedHashSet<>(List.of(
-                "https://rupiksha.in",
-                "https://www.rupiksha.in",
-                "https://*.rupiksha.in",
+                "https://rupikshapay.com",
+                "https://www.rupikshapay.com",
+                "https://*.rupikshapay.com",
                 "https://*.vercel.app",
                 "https://*.onrender.com"
         ));

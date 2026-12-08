@@ -125,7 +125,7 @@ export default function PrivacyPolicy() {
               How to delete data?
             </h2>
             <p className="text-[15px] sm:text-base leading-relaxed text-slate-800 text-justify font-normal">
-              Users can request the deletion of their account and personal information by emailing <a href="mailto:info@rupiksha.com" className="text-blue-600 font-semibold underline underline-offset-2">info@rupiksha.com</a>. Please note that while we will delete your profile access, we are legally required by the Reserve Bank of India (RBI) and other regulatory bodies to retain certain financial transaction records and KYC data for a specified period to prevent fraud and money laundering.
+              Users can request the deletion of their account and personal information through our Contact Us page or the Grievance Officer details listed below. Please note that while we will delete your profile access, we are legally required by the Reserve Bank of India (RBI) and other regulatory bodies to retain certain financial transaction records and KYC data for a specified period to prevent fraud and money laundering.
             </p>
           </section>
 
@@ -169,7 +169,7 @@ export default function PrivacyPolicy() {
               Your choices
             </h2>
             <p className="text-[15px] sm:text-base leading-relaxed text-slate-800 text-justify font-normal">
-              You have the right to access, correct, or delete your private information. You also have the right to opt out of receiving promotional emails from us. To exercise these rights, please contact us at <a href="mailto:info@rupiksha.com" className="text-blue-600 font-semibold underline underline-offset-2">info@rupiksha.com</a>
+              You have the right to access, correct, or delete your private information. You also have the right to opt out of receiving promotional emails from us. To exercise these rights, please reach out through our Contact Us page or the Grievance Officer details listed below.
             </p>
           </section>
 
@@ -191,7 +191,7 @@ export default function PrivacyPolicy() {
               Contact us
             </h2>
             <p className="text-[15px] sm:text-base leading-relaxed text-slate-800 text-justify font-normal">
-              If you have any questions about this Privacy Policy, please contact us at <a href="mailto:info@rupiksha.com" className="text-blue-600 font-semibold underline underline-offset-2">info@rupiksha.com</a>
+              If you have any questions about this Privacy Policy, please reach out through our Contact Us page or use the Grievance Officer details listed below.
             </p>
           </section>
 

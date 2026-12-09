@@ -65,34 +65,30 @@ export default function Footer() {
                     </div>
 
                     {/* Column 4: Contact Us */}
-                    <div className="flex flex-col items-start w-full">
+                    <div className="flex flex-col items-start w-full text-left">
                         <h5 className="text-xs font-bold tracking-wider uppercase text-white mb-2">
                             Contact Us
                         </h5>
-                        <div className="flex flex-col gap-2 text-xs sm:text-sm text-slate-400 w-full">
-                            <div className="flex items-start gap-2">
-                                <span className="text-sm shrink-0 mt-0.5">📍</span>
-                                <p className="leading-snug text-slate-400 m-0">
-                                    Rupiksha Service Pvt Ltd, Muzaffarpur, Bihar, 842001
-                                </p>
-                            </div>
-                            <div className="flex items-start gap-2">
-                                <span className="text-sm shrink-0 mt-0.5">📍</span>
-                                <p className="leading-snug text-slate-400 m-0">
-                                    Corporate Office - B 53, Ground Floor, Sector 02, Noida, 201301
-                                </p>
-                            </div>
-                            <div className="flex items-start gap-2">
-                                <span className="text-sm shrink-0 mt-0.5">📍</span>
-                                <p className="leading-snug text-slate-400 m-0">
-                                    Corporate Office - Office No. 05, 3rd Floor, AM Tower, Badshah Nagar, Lucknow, Uttar Pradesh, 226006
-                                </p>
-                            </div>
-                            <div className="flex items-center gap-2">
-                                <span className="text-sm shrink-0">📞</span>
+                        <div className="flex flex-col gap-2 text-xs sm:text-sm text-slate-400 w-full text-left">
+                            {[
+                                'Rupiksha Service Pvt Ltd, Muzaffarpur, Bihar, 842001',
+                                'Kanke Road, Ranchi, Jharkhand 834008',
+                                'Sarjapur Road, Bangalore, Karnataka 562125',
+                                'Corporate Office - B 53, Ground Floor, Sector 02, Noida, 201301',
+                                'Corporate Office - Office No. 05, 3rd Floor, AM Tower, Badshah Nagar, Lucknow, Uttar Pradesh, 226006',
+                            ].map((addr, idx) => (
+                                <div key={idx} className="flex items-start gap-2.5 w-full text-left">
+                                    <span className="w-4 text-sm shrink-0 mt-0.5 text-center leading-none">📍</span>
+                                    <p className="flex-1 text-left leading-snug text-slate-400 m-0">
+                                        {addr}
+                                    </p>
+                                </div>
+                            ))}
+                            <div className="flex items-center gap-2.5 w-full text-left">
+                                <span className="w-4 text-sm shrink-0 text-center leading-none">📞</span>
                                 <a 
                                     href="tel:+917004128310" 
-                                    className="text-slate-400 hover:text-white transition-colors font-medium"
+                                    className="flex-1 text-left text-slate-400 hover:text-white transition-colors font-medium"
                                 >
                                     +91 7004128310
                                 </a>

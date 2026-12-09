@@ -25,6 +25,20 @@ const Contact = () => {
             query: 'Rupiksha Service Pvt Ltd, Muzaffarpur, Bihar 842001'
         },
         {
+            id: 'ranchi',
+            name: 'Ranchi Office',
+            city: 'Ranchi',
+            address: 'Kanke Road, Ranchi, Jharkhand 834008',
+            query: 'Kanke Road, Ranchi, Jharkhand 834008'
+        },
+        {
+            id: 'bangalore',
+            name: 'Bangalore Office',
+            city: 'Bangalore',
+            address: 'Sarjapur Road, Bangalore, Karnataka 562125',
+            query: 'Sarjapur Road, Bangalore, Karnataka 562125'
+        },
+        {
             id: 'noida',
             name: 'Noida Office',
             city: 'Noida',

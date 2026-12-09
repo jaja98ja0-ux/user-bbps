@@ -25,25 +25,18 @@ const Contact = () => {
             query: 'Rupiksha Service Pvt Ltd, Muzaffarpur, Bihar 842001'
         },
         {
-            id: 'ranchi',
-            name: 'Ranchi Office',
-            city: 'Ranchi',
-            address: 'Kanke Road, Ranchi, Jharkhand 834008',
-            query: 'Kanke Road, Ranchi, Jharkhand 834008'
-        },
-        {
-            id: 'bangalore',
-            name: 'Bangalore Office',
-            city: 'Bangalore',
-            address: 'Sarjapur Road, Bangalore, Karnataka 562125',
-            query: 'Sarjapur Road, Bangalore, Karnataka 562125'
-        },
-        {
             id: 'noida',
-            name: 'Greater Noida Office',
+            name: 'Noida Office',
             city: 'Noida',
-            address: 'Gaur City, Greater Noida, Uttar Pradesh 201308',
-            query: 'Gaur City, Greater Noida, Uttar Pradesh'
+            address: 'Corporate Office - B 53, Ground Floor, Sector 02, Noida, 201301',
+            query: 'B 53, Ground Floor, Sector 02, Noida, 201301'
+        },
+        {
+            id: 'lucknow',
+            name: 'Lucknow Office',
+            city: 'Lucknow',
+            address: 'Corporate Office - Office No. 05, 3rd Floor, AM Tower, Badshah Nagar, Lucknow, Uttar Pradesh, 226006',
+            query: 'AM Tower, Badshah Nagar, Lucknow, Uttar Pradesh 226006'
         }
     ];
     const [selectedBranch, setSelectedBranch] = useState(BRANCHES[0]);

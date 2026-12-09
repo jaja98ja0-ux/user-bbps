@@ -76,6 +76,18 @@ export default function Footer() {
                                     Rupiksha Service Pvt Ltd, Muzaffarpur, Bihar, 842001
                                 </p>
                             </div>
+                            <div className="flex items-start gap-2">
+                                <span className="text-sm shrink-0 mt-0.5">📍</span>
+                                <p className="leading-snug text-slate-400 m-0">
+                                    Corporate Office - B 53, Ground Floor, Sector 02, Noida, 201301
+                                </p>
+                            </div>
+                            <div className="flex items-start gap-2">
+                                <span className="text-sm shrink-0 mt-0.5">📍</span>
+                                <p className="leading-snug text-slate-400 m-0">
+                                    Corporate Office - Office No. 05, 3rd Floor, AM Tower, Badshah Nagar, Lucknow, Uttar Pradesh, 226006
+                                </p>
+                            </div>
                             <div className="flex items-center gap-2">
                                 <span className="text-sm shrink-0">📞</span>
                                 <a 
